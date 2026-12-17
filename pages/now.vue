@@ -50,13 +50,13 @@
             <span>{{ $t('now.sections.listening.title') }}</span>
           </div>
           <div class="now-section-content">{{ $t('now.sections.listening.content') }}</div>
-          <a href="https://open.spotify.com/playlist/7da6nSZZus54BuWLQMoeKL?si=15717341272e4588" target="_blank" rel="noopener">
+          <a href="https://open.spotify.com/playlist/2mwDEQQ01qzFsleO22pYye?si=f5d90fba2aed4984" target="_blank" rel="noopener">
               {{ $t('now.sections.listening.playlistLabel') }}
           </a>
           <!-- Spotify embed -->
           <div class="spotify-embed">
             <iframe
-              src="https://open.spotify.com/embed/playlist/7da6nSZZus54BuWLQMoeKL?si=15717341272e4588"
+              src="https://open.spotify.com/embed/playlist/2mwDEQQ01qzFsleO22pYye?si=f5d90fba2aed4984"
               width="100%"
               height="180"
               frameborder="0"
@@ -74,7 +74,7 @@
 
 <script setup>
 const { locale, t } = useI18n()
-const lastUpdated = '2026-05-28T00:00:00Z'
+const lastUpdated = '2026-12-17T12:00:00Z'
 
 function formatDate(dateStr) {
   const date = new Date(dateStr)
