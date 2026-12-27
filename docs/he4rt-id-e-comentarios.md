@@ -19,6 +19,7 @@ Os artigos do blog não tinham como receber retorno dos leitores. O He4rt ID con
 | Comentário em texto puro, apagado de vez pelo autor ou pelo dono do site | Evita HTML de terceiros e respeita quem quer remover o que escreveu | Markdown, exclusão lógica |
 | Até 5 comentários por pessoa a cada 10 minutos | Contém spam sem outro serviço | Captcha |
 | Sessão, reações e comentários carregados no navegador | O artigo continua legível se o banco ou o He4rt ID caírem | Buscar durante o SSR |
+| O Claude Code não lê os arquivos `.env*`, só o `.env.example` (`.claude/settings.json`) | O `.env` guarda o segredo do He4rt ID e a senha do banco | Só pedir isso no `CLAUDE.md`, que não bloqueia nada |
 
 O nome fica gravado junto do comentário, como estava no login. Se a pessoa mudar o nome no He4rt ID, os comentários antigos mantêm o anterior.
 
