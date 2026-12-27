@@ -1,5 +1,6 @@
 ---
 title: From 6 Hours to 40 Seconds - How a Database Index Saved a Critical Production Job
+postId: database-index
 slug: from-6-hours-to-40-seconds-how-a-database-index-saved-a-critical-production-job
 description: A scheduled job that should finish in 4 hours started taking 12 and the culprit was a query with no index scanning a table that never stopped growing. See how a single composite index cut processing time from 6h18min down to 40 seconds, and finally understand what indexes are, when to use them, and why they make such a difference in practice.
 date: 2026-06-06

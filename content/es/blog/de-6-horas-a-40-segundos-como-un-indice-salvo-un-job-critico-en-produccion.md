@@ -1,5 +1,6 @@
 ---
 title: De 6 horas a 40 segundos - Cómo un índice salvó un job crítico en producción
+postId: database-index
 slug: de-6-horas-a-40-segundos-como-un-indice-salvo-un-job-critico-en-produccion
 description: Un job programado que debería terminar en 4 horas empezó a tardar 12 y el culpable era una query sin índice recorriendo una tabla que nunca dejó de crecer. Descubre cómo un único índice compuesto redujo el tiempo de procesamiento de 6h18min a 40 segundos, y entiende de una vez qué son los índices, cuándo usarlos y por qué marcan tanta diferencia en la práctica.
 date: 2026-06-06

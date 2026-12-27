@@ -1,5 +1,6 @@
 ---
 title: Testes de integração com containers
+postId: integration-tests-containers
 description: Veja como criar testes de integração mais confiáveis utilizando containers para simular ambientes reais durante a execução dos testes.
 date: 2023-03-02
 category: Testing

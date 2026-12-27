@@ -1,5 +1,6 @@
 ---
 title: Creando clases activas con EJS
+postId: ejs-active-classes
 description: 
 date: 2021-05-29
 category: WebDevelopment

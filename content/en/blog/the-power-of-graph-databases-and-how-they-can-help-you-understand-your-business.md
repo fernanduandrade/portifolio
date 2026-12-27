@@ -1,5 +1,6 @@
 ---
 title: The Power of Graph Databases and How They Can Help You Understand Your Business
+postId: graph-databases
 slug: the-power-of-graph-databases-and-how-they-can-help-you-understand-your-business
 description: Discover how graph databases transform relationships into strategic insights.
 date: 2026-07-08

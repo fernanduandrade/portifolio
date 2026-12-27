@@ -1,5 +1,6 @@
 ---
 title: Del commit al despliegue - CI/CD de una API en AWS usando GitHub Actions, ECS y Terraform
+postId: cicd-aws-terraform
 description: Aprende a crear un pipeline completo de CI/CD para una API en AWS utilizando GitHub Actions, ECS y Terraform para automatizar despliegues.
 date: 2026-03-12
 category: Cloud

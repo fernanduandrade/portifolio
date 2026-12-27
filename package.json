@@ -7,6 +7,7 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",
     "postinstall": "nuxt prepare"
   },
   "devDependencies": {
@@ -21,6 +22,8 @@
     "vue": "^3.5.11"
   },
   "dependencies": {
-    "@vercel/analytics": "^2.0.1"
+    "@vercel/analytics": "^2.0.1",
+    "openid-client": "^6.9.1",
+    "postgres": "^4.3.0"
   }
 }

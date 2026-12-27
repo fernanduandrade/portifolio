@@ -1,5 +1,6 @@
 ---
 title: Creating Active Classes with EJS
+postId: ejs-active-classes
 description: Learn how to create dynamic navigation using active classes in EJS to highlight the current page in Node.js applications.
 date: 2021-05-29
 category: WebDevelopment
