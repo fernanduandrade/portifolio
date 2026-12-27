@@ -147,6 +147,21 @@
     "loginError": "No fue posible entrar. Inténtalo de nuevo.",
     "saveError": "No fue posible guardar. Inténtalo de nuevo.",
     "tooMany": "Comentaste mucho en poco tiempo. Espera unos minutos.",
-    "unavailable": "No fue posible cargar esto ahora."
+    "unavailable": "No fue posible cargar esto ahora.",
+    "pending": "Pendiente de aprobación",
+    "approvalHint": "Tu comentario será visible para todos cuando se apruebe.",
+    "blocked": "No puedes comentar en este sitio."
+  },
+  "moderation": {
+    "title": "Moderar comentarios",
+    "empty": "No hay comentarios pendientes de aprobación.",
+    "approve": "Aprobar",
+    "delete": "Borrar",
+    "block": "Bloquear persona",
+    "confirmBlock": "¿Bloquear a {name}? No podrá volver a comentar y se borrarán sus comentarios pendientes.",
+    "blocked": "Personas bloqueadas",
+    "unblock": "Desbloquear",
+    "signIn": "Entrar con He4rt ID",
+    "forbidden": "Esta página es solo para quien administra el sitio."
   }
 }

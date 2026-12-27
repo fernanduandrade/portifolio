@@ -42,6 +42,11 @@ export function isOwner(member: Member | null) {
   return !!member && !!ownerSub && member.sub === ownerSub && member.iss === issuer
 }
 
+export async function requireOwner(event: H3Event) {
+  const member = await requireMember(event)
+  if (!isOwner(member)) throw createError({ statusCode: 403, statusMessage: 'Owner only' })
+}
+
 /** Aceita só páginas do próprio site, para o login não redirecionar a outro domínio. */
 export function localPage(path: unknown) {
   return typeof path === 'string' && /^\/(?:pt|en|es)(?:\/[\w%-]+)*$/.test(path) ? path : '/'

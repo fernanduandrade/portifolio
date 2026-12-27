@@ -17,8 +17,11 @@ Os artigos do blog não tinham como receber retorno dos leitores. O He4rt ID con
 | Postgres no Neon, com o driver `postgres` | O site precisa de um banco que persista fora do servidor | JSON ou SQLite no projeto, Giscus (login do GitHub) |
 | `postId` no frontmatter, igual nas três traduções | Os slugs mudam por idioma, e a conversa deve ser uma só | Usar o caminho da página |
 | Comentário em texto puro, apagado de vez pelo autor ou pelo dono do site | Evita HTML de terceiros e respeita quem quer remover o que escreveu | Markdown, exclusão lógica |
+| Todo comentário espera a aprovação do dono do site em `/moderation`. Os do dono entram direto | Só assim nada impróprio é publicado, e o volume é pequeno | Lista de palavras, moderação por IA, aprovar só o primeiro comentário de cada pessoa |
+| Bloqueio por `iss` + `sub`, que também apaga os pendentes da pessoa | O He4rt ID não permite ao dono do app barrar alguém | Suspensão da conta, que só a administração da He4rt faz |
 | Até 5 comentários por pessoa a cada 10 minutos | Contém spam sem outro serviço | Captcha |
 | Sessão, reações e comentários carregados no navegador | O artigo continua legível se o banco ou o He4rt ID caírem | Buscar durante o SSR |
+| O Claude Code não lê os arquivos `.env*`, só o `.env.example` (`.claude/settings.json`) | O `.env` guarda o segredo do He4rt ID e a senha do banco | Só pedir isso no `CLAUDE.md`, que não bloqueia nada |
 
 O nome fica gravado junto do comentário, como estava no login. Se a pessoa mudar o nome no He4rt ID, os comentários antigos mantêm o anterior.
 
@@ -28,7 +31,7 @@ O nome fica gravado junto do comentário, como estava no login. Se a pessoa muda
 2. Rode `pnpm db:migrate`. O comando executa os arquivos de `database/` em ordem e pode ser repetido.
 3. Rode `pnpm dev` e abra `http://localhost:3000`. Use `localhost`, porque o endereço de retorno é comparado por inteiro.
 
-`NUXT_HE4RT_OWNER_SUB` é o identificador do dono do site naquele emissor. Ele muda entre o He4rt ID local e o de produção.
+`NUXT_HE4RT_OWNER_SUB` é o identificador do dono do site naquele emissor. Ele muda entre o He4rt ID local e o de produção. Sem ele, ninguém consegue aprovar comentários.
 
 ## Novo artigo
 
