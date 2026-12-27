@@ -31,9 +31,12 @@
     <!-- Layout with TOC -->
     <div class="article-layout">
       <!-- Content -->
-      <article class="prose">
-        <ContentRenderer :value="post" />
-      </article>
+      <div class="article-main">
+        <article class="prose">
+          <ContentRenderer :value="post" />
+        </article>
+        <ArticleCommunity v-if="post.postId" :post-id="post.postId" />
+      </div>
 
       <!-- Sidebar TOC -->
       <aside class="article-toc" v-if="post.body?.toc?.links?.length">

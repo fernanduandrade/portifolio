@@ -1,5 +1,6 @@
 ---
 title: O poder de um banco de grafos e como ele pode ajudar a entender seu negócio
+postId: graph-databases
 slug: o-poder-de-um-banco-de-grafos-e-como-ele-pode-ajudar-a-entender-seu-negocio
 description: Descubra como bancos de grafos transformam relacionamentos em informação estratégica.
 date: 2026-07-08

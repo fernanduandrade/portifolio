@@ -1,5 +1,6 @@
 ---
 title: Integration Testing with Containers
+postId: integration-tests-containers
 description: Learn how to create more reliable integration tests using containers to simulate real environments during test execution.
 date: 2023-03-02
 category: Testing

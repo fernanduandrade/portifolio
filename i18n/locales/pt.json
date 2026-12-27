@@ -125,5 +125,28 @@
   "footer": {
     "builtWith": "Construído com Nuxt e MDX.",
     "backToTop": "Voltar ao topo"
+  },
+  "community": {
+    "reactions": "Reações",
+    "reaction": {
+      "heart": "Amei",
+      "clap": "Parabéns",
+      "fire": "Incrível",
+      "idea": "Aprendi algo"
+    },
+    "comments": "Comentários",
+    "empty": "Nenhum comentário ainda. Comece a conversa.",
+    "signIn": "Entrar com He4rt ID para comentar",
+    "commentAs": "Comentando como {name}",
+    "placeholder": "Escreva seu comentário",
+    "publish": "Publicar",
+    "delete": "Apagar",
+    "confirmDelete": "Apagar este comentário? Não dá para desfazer.",
+    "signOut": "Sair",
+    "loginDenied": "Você recusou o acesso. Dá para tentar de novo quando quiser.",
+    "loginError": "Não foi possível entrar. Tente de novo.",
+    "saveError": "Não foi possível salvar. Tente de novo.",
+    "tooMany": "Você comentou bastante em pouco tempo. Espere alguns minutos.",
+    "unavailable": "Não foi possível carregar agora."
   }
 }

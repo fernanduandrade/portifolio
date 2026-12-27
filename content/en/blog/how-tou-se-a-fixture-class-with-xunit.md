@@ -1,5 +1,6 @@
 ---
 title: How to Use a Fixture Class with xUnit
+postId: xunit-fixtures
 description: Learn how to use Fixtures in xUnit to share context, reduce code duplication, and better organize your automated tests.
 date: 2022-02-13
 category: Testing

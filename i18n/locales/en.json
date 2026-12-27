@@ -125,5 +125,28 @@
   "footer": {
     "builtWith": "Built with Nuxt and MDX.",
     "backToTop": "Back to top"
+  },
+  "community": {
+    "reactions": "Reactions",
+    "reaction": {
+      "heart": "Loved it",
+      "clap": "Well done",
+      "fire": "Awesome",
+      "idea": "Learned something"
+    },
+    "comments": "Comments",
+    "empty": "No comments yet. Start the conversation.",
+    "signIn": "Sign in with He4rt ID to comment",
+    "commentAs": "Commenting as {name}",
+    "placeholder": "Write your comment",
+    "publish": "Post",
+    "delete": "Delete",
+    "confirmDelete": "Delete this comment? This cannot be undone.",
+    "signOut": "Sign out",
+    "loginDenied": "You declined access. You can try again whenever you like.",
+    "loginError": "We could not sign you in. Please try again.",
+    "saveError": "We could not save it. Please try again.",
+    "tooMany": "That is a lot of comments in a short time. Please wait a few minutes.",
+    "unavailable": "We could not load this right now."
   }
 }

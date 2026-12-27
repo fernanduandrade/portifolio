@@ -1,5 +1,6 @@
 ---
 title: El poder de las bases de datos de grafos y cómo pueden ayudarte a comprender tu negocio
+postId: graph-databases
 slug: el-poder-de-las-bases-de-datos-de-grafos-y-como-pueden-ayudarte-a-comprender-tu-negocio
 description: Descubre cómo las bases de datos de grafos transforman las relaciones en información estratégica.
 date: 2026-07-08

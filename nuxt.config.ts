@@ -73,6 +73,18 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  runtimeConfig: {
+    databaseUrl: '',
+    sessionPassword: '',
+    he4rt: {
+      issuer: 'https://id.heartdevs.com',
+      clientId: '',
+      clientSecret: '',
+      redirectUri: '',
+      ownerSub: '',
+    },
+  },
+
   nitro: {
     prerender: {
       crawlLinks: true,
