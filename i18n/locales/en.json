@@ -147,6 +147,21 @@
     "loginError": "We could not sign you in. Please try again.",
     "saveError": "We could not save it. Please try again.",
     "tooMany": "That is a lot of comments in a short time. Please wait a few minutes.",
-    "unavailable": "We could not load this right now."
+    "unavailable": "We could not load this right now.",
+    "pending": "Awaiting approval",
+    "approvalHint": "Everyone will see your comment once it is approved.",
+    "blocked": "You cannot comment on this site."
+  },
+  "moderation": {
+    "title": "Moderate comments",
+    "empty": "No comments awaiting approval.",
+    "approve": "Approve",
+    "delete": "Delete",
+    "block": "Block person",
+    "confirmBlock": "Block {name}? They will no longer be able to comment, and their pending comments will be deleted.",
+    "blocked": "Blocked people",
+    "unblock": "Unblock",
+    "signIn": "Sign in with He4rt ID",
+    "forbidden": "This page is only for the site owner."
   }
 }

@@ -5,5 +5,19 @@ export type Comment = {
   name: string
   body: string
   createdAt: string
+  pending: boolean
   canDelete: boolean
+}
+
+export type ModerationQueue = {
+  pending: {
+    id: string
+    postId: string
+    postTitle: string
+    postPath: string | null
+    name: string
+    body: string
+    createdAt: string
+  }[]
+  blocked: { id: string; name: string }[]
 }

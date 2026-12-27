@@ -1,6 +1,6 @@
 <template>
   <div class="comments">
-    <h2 class="comments-title">{{ $t('community.comments') }}<span v-if="comments?.length"> ({{ comments.length }})</span></h2>
+    <h2 class="comments-title">{{ $t('community.comments') }}<span v-if="publishedCount"> ({{ publishedCount }})</span></h2>
 
     <p v-if="status === 'error'" class="comments-muted" role="alert">{{ $t('community.unavailable') }}</p>
     <p v-else-if="status === 'success' && !comments.length" class="comments-muted">{{ $t('community.empty') }}</p>
@@ -10,6 +10,7 @@
         <div class="comment-meta">
           <strong>{{ comment.name }}</strong>
           <time :datetime="comment.createdAt">{{ formatDate(comment.createdAt) }}</time>
+          <span v-if="comment.pending" class="comment-pending">{{ $t('community.pending') }}</span>
           <button v-if="comment.canDelete" type="button" class="comments-link" :disabled="saving" @click="remove(comment)">
             {{ $t('community.delete') }}
           </button>
@@ -28,8 +29,10 @@
         :maxlength="COMMENT_MAX_LENGTH"
         :placeholder="$t('community.placeholder')"
       />
+      <p v-if="!member.isOwner" class="comments-muted">{{ $t('community.approvalHint') }}</p>
       <div class="comments-actions">
         <button type="submit" class="comments-submit" :disabled="saving || !body.trim()">{{ $t('community.publish') }}</button>
+        <NuxtLinkLocale v-if="member.isOwner" to="/moderation" class="comments-link">{{ $t('moderation.title') }}</NuxtLinkLocale>
         <button type="button" class="comments-link" @click="signOut">{{ $t('community.signOut') }}</button>
       </div>
     </form>
@@ -50,9 +53,13 @@ const { locale, t } = useI18n()
 const { member, status: sessionStatus, loginUrl, signOut } = useMember()
 const { data: comments, status } = useFetch(() => `/api/comments/${props.postId}`, { server: false })
 
+const publishedCount = computed(() => comments.value?.filter((comment) => !comment.pending).length ?? 0)
+
 const body = ref('')
 const saving = ref(false)
 const errorMessage = ref('')
+
+const ERRORS = { 403: 'community.blocked', 429: 'community.tooMany' }
 
 async function save(request) {
   saving.value = true
@@ -61,7 +68,7 @@ async function save(request) {
     comments.value = await request()
     return true
   } catch (error) {
-    errorMessage.value = t(error.statusCode === 429 ? 'community.tooMany' : 'community.saveError')
+    errorMessage.value = t(ERRORS[error.statusCode] ?? 'community.saveError')
     return false
   } finally {
     saving.value = false
@@ -117,6 +124,13 @@ function formatDate(date) {
 }
 
 .comment-meta strong { font-size: 0.875rem; color: var(--text); }
+
+.comment-pending {
+  padding: 0 var(--space-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+}
 
 .comment-body {
   margin-top: var(--space-1);
