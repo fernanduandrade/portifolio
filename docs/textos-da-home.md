@@ -10,12 +10,12 @@ A home chegou a ter um destaque sobre geoprocessamento e agronegócio, seguido d
 
 | Decisão | Motivo | Alternativa descartada |
 | --- | --- | --- |
-| Uma frase só: "Sou Software Engineer e trabalho com sistemas distribuídos, cloud e geoprocessamento." | Resume a atuação em uma linha | "Construo o backend de plataformas de geoprocessamento e agronegócio." |
+| Abaixo do nome, a mesma linha do `ogTitle`: "Software Engineer \| .NET, Cloud e GIS" | É curta e direta, e a home diz o mesmo que o link compartilhado | "Construo o backend de plataformas de geoprocessamento e agronegócio."; "Sou Software Engineer e trabalho com sistemas distribuídos, cloud e geoprocessamento." |
 | Sem bio | Os artigos e projetos logo abaixo já mostram o trabalho | Parágrafo com stack e o job que caiu de 6h18 para 40 segundos |
 | O nome continua como `h1` | Quem procura pelo nome encontra a página, e o layout não muda | Frase de destaque como `h1` |
 | Título da aba e de compartilhamento com ".NET, Cloud e GIS" | São termos que recrutadores buscam | Só nome e cargo |
 
 ## Ao editar
 
-- A frase fica em `hero.lead`, nas três traduções.
+- A linha fica em `hero.lead`, nas três traduções. Se mudar, mude também `home.seo.title` e `home.seo.ogTitle`.
 - O `vue-i18n` usa `|` para separar plurais. Para exibir o caractere, escreva `{'|'}`.
