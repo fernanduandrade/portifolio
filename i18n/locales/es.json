@@ -145,6 +145,7 @@
     "confirmDelete": "¿Borrar este comentario? No se puede deshacer.",
     "signOut": "Salir",
     "loginDenied": "Rechazaste el acceso. Puedes intentarlo de nuevo cuando quieras.",
+    "loginExpired": "El inicio de sesión venció antes de terminar. Entra de nuevo.",
     "loginError": "No fue posible entrar. Inténtalo de nuevo.",
     "saveError": "No fue posible guardar. Inténtalo de nuevo.",
     "tooMany": "Comentaste mucho en poco tiempo. Espera unos minutos.",

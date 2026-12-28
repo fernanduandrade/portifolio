@@ -145,6 +145,7 @@
     "confirmDelete": "Delete this comment? This cannot be undone.",
     "signOut": "Sign out",
     "loginDenied": "You declined access. You can try again whenever you like.",
+    "loginExpired": "The sign-in expired before it finished. Please sign in again.",
     "loginError": "We could not sign you in. Please try again.",
     "saveError": "We could not save it. Please try again.",
     "tooMany": "That is a lot of comments in a short time. Please wait a few minutes.",

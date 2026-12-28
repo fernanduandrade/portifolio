@@ -145,6 +145,7 @@
     "confirmDelete": "Apagar este comentário? Não dá para desfazer.",
     "signOut": "Sair",
     "loginDenied": "Você recusou o acesso. Dá para tentar de novo quando quiser.",
+    "loginExpired": "O login expirou antes de terminar. Entre de novo.",
     "loginError": "Não foi possível entrar. Tente de novo.",
     "saveError": "Não foi possível salvar. Tente de novo.",
     "tooMany": "Você comentou bastante em pouco tempo. Espere alguns minutos.",

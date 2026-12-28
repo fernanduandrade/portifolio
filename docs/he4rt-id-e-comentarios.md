@@ -12,6 +12,7 @@ Os artigos do blog não tinham como receber retorno dos leitores. O He4rt ID con
 | --- | --- | --- |
 | `openid-client` com `client_secret_basic` e `enableNonRepudiationChecks` | O `/token` do He4rt ID recusa o segredo no corpo, e a biblioteca não confere a assinatura do ID token por padrão | `nuxt-auth-utils` 0.6: exige Nuxt 4.6+, envia o segredo no corpo e não confere a assinatura |
 | Sessão de 7 dias em cookie criptografado (`useSession` do h3) | Dispensa uma tabela de sessões | Sessão no banco |
+| A tentativa de login vale 30 minutos. Vencida ou sem cookie, a pessoa volta para `/community` com um aviso | Dá tempo de criar a conta no He4rt ID, e a pessoa entende o que houve. Antes ela caía na home, sem mensagem | 10 minutos, voltar para a home |
 | Só os escopos `openid profile` | O nome basta para assinar um comentário | Pedir também o e-mail |
 | Autor identificado por `iss` + `sub` | O nome pode mudar. A API nunca expõe o `sub` | Nome ou e-mail |
 | Postgres no Neon, com o driver `postgres` | O site precisa de um banco que persista fora do servidor | JSON ou SQLite no projeto, Giscus (login do GitHub) |

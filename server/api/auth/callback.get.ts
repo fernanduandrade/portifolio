@@ -5,7 +5,8 @@ export default defineEventHandler(async (event) => {
   const { state, nonce, verifier, returnTo = '/' } = attempt.data
   await attempt.clear()
 
-  if (!state) return sendRedirect(event, `${returnTo}?login=error#community`)
+  // Sem a tentativa guardada, o login expirou, foi concluído em outro navegador ou a URL foi aberta à mão.
+  if (!state) return sendRedirect(event, `${communityPage(event)}?login=expired#community`)
 
   try {
     const client = await he4rtClient()
