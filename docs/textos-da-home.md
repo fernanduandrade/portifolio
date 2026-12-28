@@ -12,6 +12,7 @@ A home chegou a ter um destaque sobre geoprocessamento e agronegócio, seguido d
 | --- | --- | --- |
 | Abaixo do nome, a mesma linha do `ogTitle`: "Software Engineer \| .NET, Cloud e GIS" | É curta e direta, e a home diz o mesmo que o link compartilhado | "Construo o backend de plataformas de geoprocessamento e agronegócio."; "Sou Software Engineer e trabalho com sistemas distribuídos, cloud e geoprocessamento." |
 | Sem bio | Os artigos e projetos logo abaixo já mostram o trabalho | Parágrafo com stack e o job que caiu de 6h18 para 40 segundos |
+| Sem selo de cargo acima do nome | Repetia o "Software Engineer" da linha de baixo | Selo com "Software Engineer" ou só "Brasil" |
 | O nome continua como `h1` | Quem procura pelo nome encontra a página, e o layout não muda | Frase de destaque como `h1` |
 | Título da aba e de compartilhamento com ".NET, Cloud e GIS" | São termos que recrutadores buscam | Só nome e cargo |
 

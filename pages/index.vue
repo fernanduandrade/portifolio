@@ -3,10 +3,6 @@
     <div class="container">
       <!-- Hero -->
       <section class="hero animate-in">
-        <div class="hero-badge">
-          <span class="hero-badge-dot"></span>
-          {{ heroRole }}
-        </div>
         <h1 class="hero-name">Fernando Andrade</h1>
         <p class="hero-lead">{{ $t('hero.lead') }}</p>
         <div class="hero-links">
@@ -184,8 +180,6 @@ const { data: posts } = await useAsyncData(`home-posts-${locale.value}`, () =>
 const latestPosts = computed(() => posts.value || [])
 const featuredPost = computed(() => latestPosts.value[0])
 const otherPosts = computed(() => latestPosts.value.slice(1))
-
-const heroRole = computed(() => t('hero.role').replace(/\.$/, ''))
 
 const { data: githubProjects } = useGithubProjects()
 
