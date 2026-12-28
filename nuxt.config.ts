@@ -76,6 +76,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     databaseUrl: '',
     sessionPassword: '',
+    discordWebhookUrl: '',
     he4rt: {
       issuer: 'https://id.heartdevs.com',
       clientId: '',

@@ -5,7 +5,8 @@
     "projects": "Proyectos",
     "changelog": "Changelog",
     "now": "Ahora",
-    "bookmarks": "Bookmarks"
+    "bookmarks": "Bookmarks",
+    "community": "Comunidad"
   },
   "hero": {
     "role": "Software Engineer de Brasil.",
@@ -158,10 +159,46 @@
     "approve": "Aprobar",
     "delete": "Borrar",
     "block": "Bloquear persona",
-    "confirmBlock": "¿Bloquear a {name}? No podrá volver a comentar y se borrarán sus comentarios pendientes.",
+    "confirmBlock": "¿Bloquear a {name}? No podrá volver a comentar ni usar la sala. Se borrarán sus comentarios pendientes y sus mensajes.",
     "blocked": "Personas bloqueadas",
     "unblock": "Desbloquear",
     "signIn": "Entrar con He4rt ID",
     "forbidden": "Esta página es solo para quien administra el sitio."
+  },
+  "room": {
+    "title": "Sala de la comunidad",
+    "subtitle": "Quien entra con He4rt ID recibe un avatar y un lugar en la mesa. Quien está en línea puede conversar.",
+    "loading": "Abriendo la sala…",
+    "count": "{total} en la sala, {online} en línea",
+    "online": "en línea",
+    "offline": "ausente",
+    "you": "tú",
+    "host": "anfitrión",
+    "chat": "Conversación",
+    "noMessages": "Nadie ha dicho nada en la última media hora.",
+    "placeholder": "Dile algo a la sala",
+    "send": "Enviar",
+    "chatHint": "Solo quien está en la sala lee la conversación. Los mensajes desaparecen después de 30 minutos.",
+    "invite": "Acerca una silla.",
+    "signInHint": "Al entrar, tu nombre y un avatar aparecen en la sala de la comunidad. Puedes salir de ella cuando quieras.",
+    "leave": "Salir de la sala",
+    "confirmLeave": "¿Salir de la sala? Tu avatar desaparece y tus mensajes se borran. Puedes volver después.",
+    "left": "Saliste de la sala. Nadie ve tu nombre ni tu avatar.",
+    "sitAgain": "Volver a la mesa",
+    "blocked": "No puedes participar en la sala.",
+    "tooMany": "Muchos mensajes en poco tiempo. Espera un minuto.",
+    "signOut": "Cerrar sesión",
+    "walkHint": "Haz clic en el suelo para caminar, o usa las flechas con la sala seleccionada.",
+    "floor": "Sala. Usa las flechas del teclado para caminar.",
+    "backToSeat": "Volver a mi lugar",
+    "thinkingOf": "Pensando en",
+    "drink": {
+      "coffee": "Café",
+      "energy": "Energizante"
+    },
+    "thoughtPlaceholder": "O escribe un pensamiento",
+    "think": "Pensar",
+    "thoughtHint": "Solo quien está en la sala lee lo que escribas.",
+    "thoughts": "Pensamientos en la sala"
   }
 }

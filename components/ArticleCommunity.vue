@@ -11,14 +11,7 @@
 <script setup>
 defineProps({ postId: { type: String, required: true } })
 
-const route = useRoute()
-const { t } = useI18n()
-
-const loginNotice = computed(() => {
-  if (route.query.login === 'denied') return t('community.loginDenied')
-  if (route.query.login === 'error') return t('community.loginError')
-  return ''
-})
+const loginNotice = useLoginNotice()
 </script>
 
 <style scoped>

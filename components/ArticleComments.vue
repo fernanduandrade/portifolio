@@ -36,9 +36,10 @@
         <button type="button" class="comments-link" @click="signOut">{{ $t('community.signOut') }}</button>
       </div>
     </form>
-    <a v-else-if="sessionStatus === 'success'" :href="loginUrl" rel="nofollow" class="comments-submit">
-      {{ $t('community.signIn') }}
-    </a>
+    <template v-else-if="sessionStatus === 'success'">
+      <a :href="loginUrl" rel="nofollow" class="comments-submit">{{ $t('community.signIn') }}</a>
+      <p class="comments-muted">{{ $t('room.signInHint') }}</p>
+    </template>
 
     <p v-if="errorMessage" class="comments-muted" role="alert">{{ errorMessage }}</p>
   </div>
@@ -176,7 +177,7 @@ function formatDate(date) {
   cursor: pointer;
 }
 
-a.comments-submit { margin-top: var(--space-6); }
+a.comments-submit { margin: var(--space-6) 0 var(--space-3); }
 .comments-submit:disabled { opacity: 0.5; cursor: default; }
 
 .comments-link {
