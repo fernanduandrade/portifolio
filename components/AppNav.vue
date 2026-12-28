@@ -16,6 +16,9 @@
           <NuxtLinkLocale to="/projects" :class="{ active: isActive('/projects') }" @click="isMenuOpen = false">{{ $t('nav.projects') }}</NuxtLinkLocale>
         </li>
         <li>
+          <NuxtLinkLocale to="/community" :class="{ active: isActive('/community') }" @click="isMenuOpen = false">{{ $t('nav.community') }}</NuxtLinkLocale>
+        </li>
+        <li>
           <NuxtLinkLocale to="/now" :class="{ active: isActive('/now') }" @click="isMenuOpen = false">{{ $t('nav.now') }}</NuxtLinkLocale>
         </li>
         <li>

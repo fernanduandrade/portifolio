@@ -23,6 +23,9 @@ export default defineEventHandler(async (event) => {
 
     const session = await useMemberSession(event)
     await session.update({ member: { iss, sub, name } })
+    await joinRoom({ iss, sub, name }).catch((error) => {
+      console.error('Sala: não foi possível criar o avatar.', error.message)
+    })
     return sendRedirect(event, `${returnTo}#community`)
   } catch (error) {
     if (error instanceof oidc.AuthorizationResponseError && error.error === 'access_denied') {

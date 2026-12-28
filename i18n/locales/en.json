@@ -5,7 +5,8 @@
     "projects": "Projects",
     "changelog": "Changelog",
     "now": "Now",
-    "bookmarks": "Bookmarks"
+    "bookmarks": "Bookmarks",
+    "community": "Community"
   },
   "hero": {
     "role": "Software Engineer from Brazil.",
@@ -158,10 +159,46 @@
     "approve": "Approve",
     "delete": "Delete",
     "block": "Block person",
-    "confirmBlock": "Block {name}? They will no longer be able to comment, and their pending comments will be deleted.",
+    "confirmBlock": "Block {name}? They will no longer be able to comment or use the room. Their pending comments and messages will be deleted.",
     "blocked": "Blocked people",
     "unblock": "Unblock",
     "signIn": "Sign in with He4rt ID",
     "forbidden": "This page is only for the site owner."
+  },
+  "room": {
+    "title": "Community room",
+    "subtitle": "Sign in with He4rt ID to get an avatar and a seat at the table. Anyone online can chat.",
+    "loading": "Opening the room…",
+    "count": "{total} in the room, {online} online",
+    "online": "online",
+    "offline": "offline",
+    "you": "you",
+    "host": "host",
+    "chat": "Chat",
+    "noMessages": "Nobody has said anything in the last half hour.",
+    "placeholder": "Say something to the room",
+    "send": "Send",
+    "chatHint": "Only people in the room can read the chat. Messages disappear after 30 minutes.",
+    "invite": "Pull up a chair.",
+    "signInHint": "When you sign in, your name and an avatar appear in the community room. You can leave it whenever you like.",
+    "leave": "Leave the room",
+    "confirmLeave": "Leave the room? Your avatar will disappear and your messages will be deleted. You can come back later.",
+    "left": "You left the room. Nobody can see your name or avatar.",
+    "sitAgain": "Return to the table",
+    "blocked": "You cannot take part in the room.",
+    "tooMany": "Too many messages in a short time. Please wait a minute.",
+    "signOut": "Sign out",
+    "walkHint": "Click the floor to walk, or use the arrow keys with the room selected.",
+    "floor": "Room. Use the arrow keys to walk.",
+    "backToSeat": "Return to my seat",
+    "thinkingOf": "Thinking of",
+    "drink": {
+      "coffee": "Coffee",
+      "energy": "Energy drink"
+    },
+    "thoughtPlaceholder": "Or write a thought",
+    "think": "Think",
+    "thoughtHint": "Only people in the room can read what you write.",
+    "thoughts": "Thoughts in the room"
   }
 }

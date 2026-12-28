@@ -33,6 +33,13 @@ export default defineEventHandler(async (event) => {
     insert into comments (post_id, member_iss, member_sub, member_name, body, approved_at)
     values (${postId}, ${member.iss}, ${member.sub}, ${member.name}, ${body}, ${approvedAt})
   `
+  if (!approvedAt) {
+    const excerpt = body.length > 300 ? `${body.slice(0, 300)}…` : body
+    await notifyOwner(
+      `💬 Comentário de ${member.name} em "${postId}" aguarda aprovação:\n${excerpt}\n${getRequestURL(event).origin}/pt/moderation`
+    )
+  }
+
   setResponseStatus(event, 201)
   return listComments(postId, member)
 })
