@@ -3,6 +3,9 @@
     <div class="page-header">
       <h1 class="page-title">{{ $t('room.title') }}</h1>
       <p class="page-subtitle">{{ $t('room.subtitle') }}</p>
+      <a href="https://discord.com/invite/he4rt" target="_blank" rel="noopener" class="hero-link room-discord">
+        <IconDiscord /> {{ $t('room.discord') }}
+      </a>
     </div>
 
     <div id="community" class="room-layout">
@@ -145,6 +148,8 @@ function confirmBlock(personId, name) {
   font-size: 0.875rem;
   color: var(--text-muted);
 }
+
+.room-discord { margin-top: var(--space-4); }
 
 .room-hint { margin-top: var(--space-3); }
 

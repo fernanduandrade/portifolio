@@ -168,6 +168,7 @@
   "room": {
     "title": "Sala de la comunidad",
     "subtitle": "Quien entra con He4rt ID recibe un avatar y un lugar en la mesa. Quien está en línea puede conversar.",
+    "discord": "Entrar al Discord de He4rt",
     "loading": "Abriendo la sala…",
     "count": "{total} en la sala, {online} en línea",
     "online": "en línea",

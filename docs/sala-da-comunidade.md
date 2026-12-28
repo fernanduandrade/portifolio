@@ -24,6 +24,7 @@ Os comentários só aparecem dentro de um artigo, então a comunidade quase não
 | Quem anda mantém o lugar na mesa reservado | A pessoa sempre pode voltar com um clique | Liberar o lugar |
 | Balão de pensamento com café ou energético, escolhido pela pessoa. Sem escolha, o `id` define | Dá vida à sala mesmo sem conversa. A lata é um desenho próprio, sem a marca de nenhum energético | Usar o logotipo da Monster |
 | Pensamento escrito, de até 60 caracteres, só para quem está na sala. O dono pode apagar | O texto não passa por aprovação, então segue a regra da conversa. Visitantes veem a bebida | Mostrar a todos, aprovar cada pensamento |
+| Convite do Discord da He4rt no topo da página, para visitantes e membros | A conversa da comunidade acontece lá, e a sala é a porta de entrada. No topo, o link aparece mesmo se a sala não carregar | Link só para quem entrou, ou só no rodapé |
 | Cenário de evento entre amigos (palco, telão, bar e som) desenhado em código (`RoomSprite`), acima das mesas | Não depende de imagens nem de licença. Acima das mesas, ele não muda de lugar quando a sala cresce | Parquinho, que existiu antes do primeiro commit. Pacote de tiles pronto |
 | Mesas de quatro lugares, no mínimo quatro mesas, por ordem de chegada e com o dono no primeiro lugar | Mesas pequenas lembram uma roda de amigos, e a pessoa quase sempre encontra seu lugar onde deixou | Uma mesa grande de seis lugares, mesas por tema |
 

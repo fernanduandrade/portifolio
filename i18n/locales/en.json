@@ -168,6 +168,7 @@
   "room": {
     "title": "Community room",
     "subtitle": "Sign in with He4rt ID to get an avatar and a seat at the table. Anyone online can chat.",
+    "discord": "Join the He4rt Discord",
     "loading": "Opening the room…",
     "count": "{total} in the room, {online} online",
     "online": "online",
