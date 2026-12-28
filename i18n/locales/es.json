@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Software Engineer de Brasil.",
-    "bio": "Soy Software Engineer y trabajo con sistemas distribuidos, cloud y geoprocesamiento. Aquí están mis proyectos y lo que aprendo en el camino."
+    "bio": "Construyo el backend de plataformas de geoprocesamiento y agronegocio. Trabajo con .NET, mensajería y cloud, desde el servicio hasta la consulta en la base de datos. En uno de los casos que cuento aquí, un job de producción pasó de 6h18 a 40 segundos."
   },
   "home": {
     "latestPosts": "Últimas publicaciones",
@@ -23,9 +23,9 @@
     "moreOnNow": "Más en mi página ahora →",
     "cvTitle": "Descargar CV",
     "seo": {
-      "title": "Fernando Andrade — Software Engineer",
+      "title": "Fernando Andrade — Software Engineer {'|'} .NET, Cloud y GIS",
       "description": "Sitio web personal de Fernando Andrade. Explora mi portafolio de arquitectura de software, sistemas distribuidos, cloud, GIS y artículos técnicos.",
-      "ogTitle": "Fernando Andrade — Software Engineer",
+      "ogTitle": "Fernando Andrade — Software Engineer {'|'} .NET, Cloud y GIS",
       "ogDescription": "Portafolio y artículos sobre arquitectura de software, sistemas distribuidos, cloud, GIS y trabajo de ingeniería.",
       "ogType": "website",
       "twitterCard": "summary_large_image"
