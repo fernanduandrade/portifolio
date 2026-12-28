@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Software Engineer de Brasil.",
-    "bio": "Construyo el backend de plataformas de geoprocesamiento y agronegocio. Trabajo con .NET, mensajería y cloud, desde el servicio hasta la consulta en la base de datos. En uno de los casos que cuento aquí, un job de producción pasó de 6h18 a 40 segundos."
+    "lead": "Soy Software Engineer y trabajo con sistemas distribuidos, cloud y geoprocesamiento."
   },
   "home": {
     "latestPosts": "Últimas publicaciones",

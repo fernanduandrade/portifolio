@@ -8,8 +8,7 @@
           {{ heroRole }}
         </div>
         <h1 class="hero-name">Fernando Andrade</h1>
-        <p class="hero-lead">{{ heroLead }}</p>
-        <p v-if="heroBio" class="hero-bio">{{ heroBio }}</p>
+        <p class="hero-lead">{{ $t('hero.lead') }}</p>
         <div class="hero-links">
           <a
             :href="locale === 'pt' ? '/curriculum/CV_PT.pdf' : '/curriculum/CV_EN.pdf'"
@@ -186,14 +185,7 @@ const latestPosts = computed(() => posts.value || [])
 const featuredPost = computed(() => latestPosts.value[0])
 const otherPosts = computed(() => latestPosts.value.slice(1))
 
-// Primeira frase da bio vira o destaque do hero; o restante fica como texto de apoio.
 const heroRole = computed(() => t('hero.role').replace(/\.$/, ''))
-const heroBioParts = computed(() => {
-  const [lead, ...rest] = t('hero.bio').split(/(?<=\.)\s+/)
-  return { lead, rest: rest.join(' ') }
-})
-const heroLead = computed(() => heroBioParts.value.lead)
-const heroBio = computed(() => heroBioParts.value.rest)
 
 const { data: githubProjects } = useGithubProjects()
 

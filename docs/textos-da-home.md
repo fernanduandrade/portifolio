@@ -4,19 +4,18 @@ Decidido em 2026-12-28. Os textos ficam em `i18n/locales/*.json`, nas chaves `he
 
 ## Contexto
 
-A home dizia "trabalho com sistemas distribuídos, cloud e geoprocessamento". A frase citava áreas, mas não o que é construído nem para quem, e o geoprocessamento, que é o diferencial, vinha por último.
+A home chegou a ter um destaque sobre geoprocessamento e agronegócio, seguido de uma bio com stack e um caso de produção. O resultado ficou longo e foi desfeito no mesmo dia. O título da aba, curto e direto, é a referência de tom.
 
 ## Decisões
 
 | Decisão | Motivo | Alternativa descartada |
 | --- | --- | --- |
-| Destaque: "Construo o backend de plataformas de geoprocessamento e agronegócio." | Diz o que é construído e para qual setor | "Especializado em sistemas distribuídos e dados geográficos" (mais genérica); "Sistemas de geoprocessamento de ponta a ponta" (mais full stack) |
+| Uma frase só: "Sou Software Engineer e trabalho com sistemas distribuídos, cloud e geoprocessamento." | Resume a atuação em uma linha | "Construo o backend de plataformas de geoprocessamento e agronegócio." |
+| Sem bio | Os artigos e projetos logo abaixo já mostram o trabalho | Parágrafo com stack e o job que caiu de 6h18 para 40 segundos |
 | O nome continua como `h1` | Quem procura pelo nome encontra a página, e o layout não muda | Frase de destaque como `h1` |
-| Citar o job que caiu de 6h18 para 40 segundos | É um resultado concreto, contado no artigo sobre índices | Adjetivos como "escalável" e "alta performance" |
 | Título da aba e de compartilhamento com ".NET, Cloud e GIS" | São termos que recrutadores buscam | Só nome e cargo |
 
 ## Ao editar
 
-- A primeira frase de `hero.bio` vira o destaque, e o restante vira o texto de apoio (`pages/index.vue`).
+- A frase fica em `hero.lead`, nas três traduções.
 - O `vue-i18n` usa `|` para separar plurais. Para exibir o caractere, escreva `{'|'}`.
-- Se o artigo sobre índices sair do ar, retire o número da home.

@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Software Engineer from Brazil.",
-    "bio": "I build the backend behind geospatial and agribusiness platforms. I work with .NET, messaging and cloud, from the service down to the database query. In one case I write about here, a production job went from 6h18 to 40 seconds."
+    "lead": "I'm a Software Engineer working with distributed systems, cloud, and geoprocessing."
   },
   "home": {
     "latestPosts": "Latest articles",

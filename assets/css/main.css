@@ -262,14 +262,6 @@ img {
   line-height: 1.5;
   color: var(--text);
   max-width: 30em;
-  margin-bottom: var(--space-3);
-}
-
-.hero-bio {
-  font-size: 1rem;
-  line-height: 1.7;
-  color: var(--text-muted);
-  max-width: 30em;
   margin-bottom: 36px;
 }
 

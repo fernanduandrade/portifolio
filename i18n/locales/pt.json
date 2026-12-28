@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Software Engineer.",
-    "bio": "Construo o backend de plataformas de geoprocessamento e agronegócio. Trabalho com .NET, mensageria e cloud, do serviço à consulta no banco. Em um dos casos que conto aqui, um job de produção caiu de 6h18 para 40 segundos."
+    "lead": "Sou Software Engineer e trabalho com sistemas distribuídos, cloud e geoprocessamento."
   },
   "home": {
     "latestPosts": "Últimos artigos",
